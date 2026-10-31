@@ -1,0 +1,17 @@
+{
+ "name": "João Pessoa (city)",
+ "full": "the Município de João Pessoa, the city of João Pessoa (Paraíba)",
+ "code": "BR-PB-JOAO-PESSOA",
+ "slug": "brazil-joao-pessoa-city",
+ "parent": "br-pb",
+ "official": "official gazette",
+ "publisher": "Câmara Municipal de João Pessoa",
+ "site": "Câmara Municipal de João Pessoa, SAPL",
+ "site_url": "https://sapl.joaopessoa.pb.leg.br/norma/14101",
+ "holds": "| Folder | Act | Versions |\n| --- | --- | ---: |\n| `lei-organica/` | Lei Orgânica do Município de João Pessoa (1990), updated up to Emenda nº 44/2026 | 1 |\n\n**Lei Orgânica only, for now.** The text is given **only as the Câmara's updated edition**, credited to the Câmara as the oldest version available. State law is in [brazil-paraiba-law](https://github.com/lexifina/brazil-paraiba-law); federal law in [brazil-law](https://github.com/lexifina/brazil-law).",
+ "dates": "The one version is dated by the edition itself: the PDF \"atualizado até a Emenda à Lei Orgânica nº 44/2026\" was created on 3 June 2026 (its notes give each amendment's number and year only). Commits are at noon in João Pessoa.",
+ "built": "The PDF's text layer is read with pdftotext from the first page of the text; the cover, the table of contents, the page footers and the alteration notes in parentheses (\"(Redação dada pela Emenda à Lei Orgânica nº 12/2008)\", \"(Inciso acrescentado pela ...)\") are left out, and a paragraph broken across two pages is joined again. One file per Art.; headings stand above the first article under them.",
+ "limits": "Not a history: the Lei Orgânica as promulgated on 2 April 1990 and the wordings its amendments replaced are not in the edition, and the notes that say which amendment changed which provision are left out. The text is not the official version.",
+ "build": "built: the Lei Orgânica of João Pessoa, from the Câmara Municipal's updated edition",
+ "terms": ""
+}
