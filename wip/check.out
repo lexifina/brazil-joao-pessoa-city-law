@@ -1,0 +1,12 @@
+{
+ "acts": 2,
+ "versions": 2,
+ "mismatches": 0,
+ "trailer_errors": 0,
+ "missing_in_force": 0,
+ "merges": 0,
+ "backwards": 0,
+ "future_dated": 0,
+ "details": [],
+ "corpus_sha256": "fb6ca3b4e986ab51fa21fd8f023c4d63df8eab6cb4b1351139d8bc491e2954da"
+}
