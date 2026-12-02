@@ -1,0 +1,21 @@
+{
+ "corpus": "br/paraiba/joao-pessoa/acts",
+ "path": "brazil/paraiba/joao-pessoa/acts",
+ "acts": 4,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de João Pessoa",
+ "name": "João Pessoa",
+ "code": "BR-PB-JOAO-PESSOA",
+ "language": "pt",
+ "coverage": "4 acts, 4 dated versions from 2024-05-16 to 2026-06-03; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2024-05-16",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de João Pessoa.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
