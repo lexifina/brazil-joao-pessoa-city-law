@@ -10,7 +10,7 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 
 | Folder | Act | Versions |
 | --- | --- | ---: |
-| `lei-organica/` | Lei Orgânica do Município de João Pessoa (1990), updated up to Emenda nº 44/2026 | 1 |
+| `constitution/lei-organica/` | Lei Orgânica do Município de João Pessoa (1990), updated up to Emenda nº 44/2026 | 1 |
 
 **Lei Orgânica only, for now.** The text is given **only as the Câmara's updated edition**, credited to the Câmara as the oldest version available. State law is in [brazil-paraiba-law](https://github.com/lexifina/brazil-paraiba-law); federal law in [brazil-law](https://github.com/lexifina/brazil-law).
 
